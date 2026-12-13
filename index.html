@@ -4,303 +4,401 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>CV_Ankit_Bhanderi</title>
-    <link type="text/css" rel="stylesheet" href="css/style.css" />
+    <meta name="description" content="Ankit Bhanderi — Software Engineer specializing in .NET, C#, Web APIs, full-stack web development, and desktop/OCR solutions.">
+    <meta property="og:title" content="Ankit Bhanderi — Software Engineer">
+    <meta property="og:description" content="CV and project portfolio of Ankit Bhanderi, Software Engineer.">
+    <meta property="og:type" content="website">
+    <title>Ankit Bhanderi — Software Engineer</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23253546'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='700' font-size='28' fill='%23E7C0B7'%3EAB%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
+    <div class="toolbar no-print" aria-label="Page actions">
+        <button type="button" class="tool-btn" id="themeToggle" aria-label="Toggle color theme" title="Toggle Light/Dark Theme">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="5"></circle>
+                <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+            <span class="tool-label" id="themeLabel">Dark</span>
+        </button>
+        <button type="button" class="tool-btn tool-btn--accent" id="printBtn" title="Print or Save as PDF">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polyline points="6 9 6 2 18 2 18 9"></polyline>
+                <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+                <rect x="6" y="14" width="12" height="8"></rect>
+            </svg>
+            <span class="tool-label">Print / PDF</span>
+        </button>
+    </div>
 
+    <div class="page-wrapper">
+        <div class="resume-card">
+            <div class="accent-banner" aria-hidden="true"></div>
 
-    <div class="main">
-        <div class="skew">
-        </div>
-        <div class="container">
-            <div class="left">
-                <div class="leftcontainer">
-                    <div class="logo">
-                        <img src="images/AnkitBhanderi.jpeg" alt="Profile image">
+            <div class="resume-grid">
+                <!-- Left Sidebar -->
+                <aside class="sidebar">
+                    <div class="profile-photo-wrap">
+                        <img src="images/AnkitBhanderi.jpeg" alt="Portrait of Ankit Bhanderi" class="profile-photo">
                     </div>
-                    <div class="professionskill">
-                        <div class="leftheader">
-                            Proffessional skills
-                        </div>
-                        <div class="leftcontent">
-                            <ul>
-                                <li>Web Development</li>
+
+                    <div class="mobile-identity">
+                        <h1>Ankit Bhanderi</h1>
+                        <p class="role-title">Software Engineer</p>
+                    </div>
+
+                    <section class="side-section">
+                        <h2 class="side-heading">Professional Skills</h2>
+                        <ul class="pill-list">
+                            <li>Web Development</li>
+                            <li>Full-Stack Architecture</li>
+                            <li>RESTful API Design</li>
+                            <li>Desktop &amp; OCR Solutions</li>
+                        </ul>
+                    </section>
+
+                    <section class="side-section">
+                        <h2 class="side-heading">Technical Skills</h2>
+
+                        <div class="skill-group">
+                            <h3>Backend &amp; .NET</h3>
+                            <ul class="tag-list">
+                                <li>C#</li>
+                                <li>ASP.NET Core</li>
+                                <li>ASP.NET MVC</li>
+                                <li>ASP.NET Web Forms</li>
+                                <li>Web API</li>
+                                <li>Entity Framework</li>
+                                <li>WinForms</li>
+                                <li>Windows Services</li>
+                                <li>Quartz</li>
                             </ul>
                         </div>
-                    </div>
-                    <div class="technicalskill">
-                        <div class="leftheader">
-                            Technical Skills
-                        </div>
-                        <div class="leftcontent">
-                            <ul>
-                                <li>ASP.NET MVC</li>
-                                <li>C#</li>
+
+                        <div class="skill-group">
+                            <h3>Frontend &amp; JS</h3>
+                            <ul class="tag-list">
                                 <li>JavaScript</li>
-                                <li>JQuery </li>
-                                <li>HTML</li>
-                                <li>CSS</li>
-                                <li>Web Api</li>
-                                <li>Entity Framework</li>
-                                <li>Git</li>
-                                <li>TFS</li>
+                                <li>Angular</li>
+                                <li>React</li>
+                                <li>Node.js</li>
+                                <li>jQuery</li>
+                                <li>HTML5</li>
+                                <li>CSS3</li>
+                                <li>Bootstrap</li>
+                            </ul>
+                        </div>
+
+                        <div class="skill-group">
+                            <h3>Data, Cloud &amp; Tools</h3>
+                            <ul class="tag-list">
                                 <li>SQL Server</li>
                                 <li>MongoDB</li>
                                 <li>Firebase</li>
+                                <li>Azure Blob Storage</li>
+                                <li>LeadTools OCR</li>
+                                <li>iTextSharp</li>
+                                <li>Git</li>
+                                <li>TFS</li>
                             </ul>
                         </div>
-                    </div>
-                    <div class="contact">
-                        <div class="leftheader">
-                            Contact
-                        </div>
-                        <div class="leftcontent">
-                            <ul>
-                                <li>P&nbsp;:&nbsp;&nbsp;+91&nbsp;7575079032</li>
-                                <li>E&nbsp;:&nbsp;&nbsp;
+                    </section>
+
+                    <section class="side-section">
+                        <h2 class="side-heading">Contact</h2>
+                        <ul class="contact-list">
+                            <li>
+                                <span class="contact-label">Phone</span>
+                                <a href="tel:+917575079032">+91 75750 79032</a>
+                            </li>
+                            <li>
+                                <span class="contact-label">Email</span>
+                                <div class="copy-row">
                                     <a href="mailto:baj9032@gmail.com">baj9032@gmail.com</a>
-                                </li>
-                                <li>W&nbsp;:&nbsp;
-                                    <a href="http://baj9032.herokuapp.com/" target="_blank">baj9032.herokuapp.com</a>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="contact">
-                        <div class="leftheader">
-                            Hire Me
-                        </div>
-                        <div class="leftcontent">
-                            <ul>
-                                <li>
-                                    <a target="_blank" class="link" href="https://www.upwork.com/o/profiles/users/_~01aec6a2ae7bab7f24/">UPWORK</a>
-                                </li>
-                                <li>
-                                    <a target="_blank" class="link" href="https://www.fiverr.com/baj9032">FIVER</a>
-                                </li>
-                                <li>
-                                    <a target="_blank" class="link" href="https://www.freelancer.in/u/ankitbhanderi">FREELANCER</a>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="right">
-                <div class="rightcontainer">
-                    <div class="namesection">
-                        <h1>Ankit
-                            <br/>Bhanderi</h3>
-                            <h3>Software Engineer</h1>
-                    </div>
-                    <div class="aboutus">
-                        <div class="rightheader">
-                            About
-                        </div>
-                        <div class="rightcontent">
-                            <h4> By Day : </h4> I am working as a software engineer in Trimantra software solution LLP.I have
-                            worked on different technologies like ASP.net MVC, Winform, OCR Tool (LeadTool).You can find
-                            my portfolio by
-                            <a target="_blank" class="link" href="http://baj9032.herokuapp.com">Clicking here</a>.
-                            <br>
-                            <h4> By Night : </h4> My ultimate goal is to work as a full stack developer. For Fulfillment of my
-                            desire I am working on diffrent front end technologies like Angular2,Angular4,React,Nodejs and
-                            also I have published my angular2/4 library on Npmjs.You can find me on npm by
-                            <a target="_blank" class="link" href="https://www.npmjs.com/~baj9032">Clicking here</a>.
+                                    <button type="button" class="copy-btn no-print" data-copy="baj9032@gmail.com" title="Copy email address" aria-label="Copy email address">
+                                        Copy
+                                    </button>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="contact-label">GitHub</span>
+                                <a href="https://github.com/baj9032" target="_blank" rel="noopener noreferrer">github.com/baj9032</a>
+                            </li>
+                            <li>
+                                <span class="contact-label">npm</span>
+                                <a href="https://www.npmjs.com/~baj9032" target="_blank" rel="noopener noreferrer">npmjs.com/~baj9032</a>
+                            </li>
+                            <li>
+                                <span class="contact-label">Legacy Portfolio</span>
+                                <a href="http://baj9032.herokuapp.com/" target="_blank" rel="noopener noreferrer">baj9032.herokuapp.com</a>
+                            </li>
+                        </ul>
+                    </section>
 
+                    <section class="side-section">
+                        <h2 class="side-heading">Hire Me</h2>
+                        <div class="hire-links">
+                            <a href="https://www.upwork.com/o/profiles/users/_~01aec6a2ae7bab7f24/" target="_blank" rel="noopener noreferrer" class="hire-pill">Upwork</a>
+                            <a href="https://www.fiverr.com/baj9032" target="_blank" rel="noopener noreferrer" class="hire-pill">Fiverr</a>
+                            <a href="https://www.freelancer.in/u/ankitbhanderi" target="_blank" rel="noopener noreferrer" class="hire-pill">Freelancer</a>
                         </div>
-                    </div>
-                    <div class="divider">
-                    </div>
-                    <div class="education">
-                        <div class="rightheader">
-                            Education
+                    </section>
+                </aside>
+
+                <!-- Main Content -->
+                <main class="content">
+                    <header class="desktop-identity">
+                        <h1>Ankit <span class="name-accent">Bhanderi</span></h1>
+                        <p class="role-title">Software Engineer</p>
+                    </header>
+
+                    <section class="main-section" id="about">
+                        <h2 class="section-heading">About</h2>
+                        <div class="about-grid">
+                            <div class="about-card">
+                                <h3>By Day</h3>
+                                <p>
+                                    Working as a Software Engineer at Trimantra Software Solution LLP across enterprise
+                                    and desktop technologies including ASP.NET MVC, ASP.NET Core, WinForms, Web APIs,
+                                    and OCR workflows powered by LeadTools SDK.
+                                </p>
+                            </div>
+                            <div class="about-card">
+                                <h3>By Night</h3>
+                                <p>
+                                    Passionate about full-stack engineering—building with modern JavaScript frameworks
+                                    and runtimes including Angular, React, and Node.js, and maintaining an Angular
+                                    package published on
+                                    <a href="https://www.npmjs.com/~baj9032" target="_blank" rel="noopener noreferrer">npm</a>.
+                                </p>
+                            </div>
                         </div>
-                        <div class="rightcontent">
-                            <h4> S.S.C </h4>
-                            <div>
-                                Gujarat Secondary Education Board | March 2008
+                    </section>
+
+                    <section class="main-section" id="experience">
+                        <div class="section-header-row">
+                            <h2 class="section-heading">Work Experience &amp; Projects</h2>
+                            <div class="filter-bar no-print" role="group" aria-label="Filter projects by stack">
+                                <button type="button" class="filter-btn is-active" data-filter="all">All (7)</button>
+                                <button type="button" class="filter-btn" data-filter="web">Web &amp; API</button>
+                                <button type="button" class="filter-btn" data-filter="desktop">Desktop &amp; OCR</button>
                             </div>
                         </div>
 
+                        <!-- Trimantra -->
+                        <article class="experience-block">
+                            <div class="exp-header">
+                                <div>
+                                    <h3>Trimantra Software Solution LLP</h3>
+                                    <p class="exp-role">Software Engineer</p>
+                                </div>
+                                <div class="exp-meta">
+                                    <span class="exp-dates">Sept 2016 &ndash; Present</span>
+                                    <a href="http://www.trimantra.com/" target="_blank" rel="noopener noreferrer" class="exp-link">trimantra.com</a>
+                                </div>
+                            </div>
 
-                        <div class="rightcontent">
-                            <h4> H.S.C </h4>
-                            <div>
-                                Gujarat Higher Secondary Education Board | 2008 - 2010
+                            <div class="projects-grid">
+                                <article class="project-card" data-category="desktop web">
+                                    <div class="project-top">
+                                        <h4>Time Tracker</h4>
+                                        <span class="team-badge">Team of 1</span>
+                                    </div>
+                                    <p class="project-desc">
+                                        Desktop activity-monitoring application capturing screenshots, keystrokes, and
+                                        mouse click counts at configurable intervals. Buffers records locally when offline
+                                        and syncs automatically to the server, paired with an admin web portal for viewing
+                                        screenshots and managing user roles.
+                                    </p>
+                                    <ul class="tech-pills">
+                                        <li>WinForms</li>
+                                        <li>C# 6.0</li>
+                                        <li>Windows Services</li>
+                                        <li>Web API</li>
+                                        <li>SQL Server 2014</li>
+                                        <li>AJAX</li>
+                                    </ul>
+                                </article>
+
+                                <article class="project-card" data-category="desktop web">
+                                    <div class="project-top">
+                                        <h4>Lateetud App</h4>
+                                        <span class="team-badge">Team of 5</span>
+                                    </div>
+                                    <p class="project-desc">
+                                        Web-based OCR solution converted from a desktop workflow using the
+                                        <a href="https://www.leadtools.com/" target="_blank" rel="noopener noreferrer">LeadTools SDK</a>.
+                                        Converts uploaded PNG, JPEG, and PDF documents to TIFF, supports interactive
+                                        annotations (rectangles, ellipses, circles, tables, stars), and executes automated
+                                        OCR on document upload.
+                                    </p>
+                                    <ul class="tech-pills">
+                                        <li>LeadTools SDK</li>
+                                        <li>WinForms</li>
+                                        <li>C# 6.0</li>
+                                        <li>Web API</li>
+                                        <li>Windows Services</li>
+                                        <li>SQL Server 2014</li>
+                                    </ul>
+                                </article>
+
+                                <article class="project-card" data-category="desktop">
+                                    <div class="project-top">
+                                        <h4>PDFTextScanner</h4>
+                                        <span class="team-badge">Team of 2</span>
+                                    </div>
+                                    <p class="project-desc">
+                                        Windows Forms utility that scans PDF files using configurable regular expressions
+                                        and automatically routes matched documents. Driven by separate application
+                                        configuration (source directory, trial/license mode) and rule configuration
+                                        (regex patterns, target folders) files.
+                                    </p>
+                                    <ul class="tech-pills">
+                                        <li>WinForms</li>
+                                        <li>C#</li>
+                                        <li>iTextSharp</li>
+                                        <li>jQuery</li>
+                                        <li>Windows Setup</li>
+                                    </ul>
+                                </article>
+
+                                <article class="project-card" data-category="web">
+                                    <div class="project-top">
+                                        <h4>KajiMe</h4>
+                                        <span class="team-badge">Team of 3</span>
+                                    </div>
+                                    <p class="project-desc">
+                                        Cloud-backed API for a tour management mobile application enabling admins to
+                                        create and update tours, activities, and events, upload destination media, and
+                                        support user ratings and ticket purchases. Built the backend in collaboration with
+                                        a frontend developer in Thailand.
+                                    </p>
+                                    <ul class="tech-pills">
+                                        <li>Web API</li>
+                                        <li>C# 6.0</li>
+                                        <li>Entity Framework</li>
+                                        <li>SQL Server 2016</li>
+                                        <li>Azure</li>
+                                        <li>Azure Blob Storage</li>
+                                    </ul>
+                                </article>
+
+                                <article class="project-card" data-category="web">
+                                    <div class="project-top">
+                                        <h4>Medical Digital Assistant</h4>
+                                        <span class="team-badge">Team of 3</span>
+                                    </div>
+                                    <p class="project-desc">
+                                        Web platform for managing personal medical report histories across cardiology
+                                        (systolic/diastolic blood pressure and pulse rate with timestamps) and blood sugar
+                                        (random, fasting, and postprandial levels), with exportable Excel and PDF reports.
+                                    </p>
+                                    <ul class="tech-pills">
+                                        <li>ASP.NET Core</li>
+                                        <li>C#</li>
+                                        <li>jQuery</li>
+                                        <li>Bootstrap</li>
+                                    </ul>
+                                </article>
+
+                                <article class="project-card" data-category="web">
+                                    <div class="project-top">
+                                        <h4>Quick Box Social (QBS)</h4>
+                                        <span class="team-badge">Team of 3</span>
+                                    </div>
+                                    <p class="project-desc">
+                                        Multi-tenant campaign management platform for administrators, resellers, and
+                                        client teams. Supports hierarchical onboarding of resellers and client users with
+                                        role-based authority and scheduled background jobs.
+                                    </p>
+                                    <ul class="tech-pills">
+                                        <li>ASP.NET MVC</li>
+                                        <li>C#</li>
+                                        <li>SQL Server</li>
+                                        <li>Quartz</li>
+                                        <li>jQuery</li>
+                                        <li>Bootstrap</li>
+                                    </ul>
+                                </article>
+                            </div>
+                        </article>
+
+                        <!-- Orail Services -->
+                        <article class="experience-block">
+                            <div class="exp-header">
+                                <div>
+                                    <h3>Orail Services</h3>
+                                    <p class="exp-role">Jr. .NET Developer</p>
+                                </div>
+                                <div class="exp-meta">
+                                    <span class="exp-dates">Aug 2014 &ndash; June 2016</span>
+                                    <a href="http://www.orailhost.com/www/index.htm" target="_blank" rel="noopener noreferrer" class="exp-link">orailhost.com</a>
+                                </div>
+                            </div>
+
+                            <div class="projects-grid">
+                                <article class="project-card" data-category="web">
+                                    <div class="project-top">
+                                        <h4>Jewelry Optimizer &amp; Diamond Optimizer</h4>
+                                        <span class="team-badge">Team of 12</span>
+                                    </div>
+                                    <p class="project-desc">
+                                        Enterprise web suite for diamond and jewelry manufacturers encompassing Sales CRM,
+                                        Manufacturing, Accounting, Masters, Product Development (PD), User &amp; Role
+                                        Management with page-level permissions, and E-Catalog Management for configurable
+                                        storefront headers, footers, menus, and sidebars.
+                                    </p>
+                                    <ul class="tech-pills">
+                                        <li>ASP.NET Web Forms</li>
+                                        <li>C#</li>
+                                        <li>SQL Server 2012</li>
+                                        <li>jQuery</li>
+                                        <li>AJAX</li>
+                                    </ul>
+                                </article>
+                            </div>
+                        </article>
+                    </section>
+
+                    <section class="main-section" id="education">
+                        <h2 class="section-heading">Education</h2>
+                        <div class="education-list">
+                            <div class="edu-item">
+                                <div>
+                                    <h3>B.E. in Information Technology</h3>
+                                    <p>Gujarat Technological University</p>
+                                </div>
+                                <span class="edu-date">2010 &ndash; 2014</span>
+                            </div>
+                            <div class="edu-item">
+                                <div>
+                                    <h3>Higher Secondary Certificate (H.S.C.)</h3>
+                                    <p>Gujarat Higher Secondary Education Board</p>
+                                </div>
+                                <span class="edu-date">2008 &ndash; 2010</span>
+                            </div>
+                            <div class="edu-item">
+                                <div>
+                                    <h3>Secondary School Certificate (S.S.C.)</h3>
+                                    <p>Gujarat Secondary Education Board</p>
+                                </div>
+                                <span class="edu-date">March 2008</span>
                             </div>
                         </div>
-
-                        <div class="rightcontent">
-                            <h4> information technology (B.E) </h4>
-                            <div>
-                                Gujarat Technological University | 2010- 2014
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="divider">
-                    </div>
-                    <div class="workexperince">
-                        <div class="rightheader">
-                            Work Exprerience and projects
-                        </div>
-                        <div class="rightcontent">
-
-                            <h4> Orail Services
-                                <span>
-                                    <a target="_blank" class="link" href="http://www.orailhost.com/www/index.htm">(www.orailhost.com)</a>
-                                </span>
-                            </h4>
-                            <div>
-                                Jr .NET Developer | Aug 2014 - June 2016
-                            </div>
-                            <div class="projects">
-                                <div class="title">
-                                    Jewelry Optimizer & Diamond Optimizer
-                                </div>
-                                <div class="description">
-                                    Basically, The Jewelry Optimizer & Diamond Optimizer is web application build for Diamond and Jewellery manufacturer companies.
-                                    Some module of the application is Sales CRM, Manufacturing, Account, User & Role Management,
-                                    E-catalog Management, PD (Production Development), Master's. Every module has different
-                                    responsibility. SalesCRM is Responsible for Sales Detail of Diamond and Jewellery. Manufacturing
-                                    module is responsible for saving manufacturing detail of Jewellery and Diamond. User
-                                    & Role Management is responsible to give permission on a particular page to a specific
-                                    user. PD is responsible for making different design of Jewellery. E-catalog Management
-                                    provides a facility for configure footer, header, menu and sidebar for website.
-
-                                </div>
-                                <div class="devtool">
-                                    ASP.NET Webform, C#, SQL Server 2012, jQuery, Ajax
-                                </div>
-                                <div class="teamsize"> 12</div>
-                            </div>
-                        </div>
-                        <div class="rightcontent">
-                            <h4> Trimantra Software Solution LLP
-                                <span>
-                                    <a target="_blank" class="link" href="http://www.trimantra.com/">(www.trimantra.com)</a>
-                                </span>
-                            </h4>
-                            <div>
-                                Software Engineer | Sept 2016 - Still Date
-                            </div>
-                            <div class="projects">
-                                <div class="title">
-                                    Time Tracker
-                                </div>
-                                <div class="description">
-                                    Time Tracker is a desktop application. The main purpose of this application is capture user's screen, keystroke, mouse click
-                                    count at a particular time interval. In this application users screen shot detail is
-                                    saved in local system and when the user connected to internet all the user's screen detail
-                                    is uploaded to the server. On the server there is another web application is available.
-                                    Using this web application admin can see a user's screen shot detail and change the role
-                                    of the user.
-
-                                </div>
-                                <div class="devtool">
-                                    Windows form application, C# 6.0, SQL Server 2014, Ajax, Windows Services, Web Api
-                                </div>
-                                <div class="teamsize"> 1</div>
-                            </div>
-                            <div class="projects">
-                                <div class="title">
-                                    Lateetud App
-                                </div>
-                                <div class="description">
-                                    Lateetud App is a web solution for OCR (Optical character recognition). In these web based solutions. we converted desktop
-                                    application into web application using LeadTools SDK. In LeadTool windows form Application
-                                    user can upload file (ex: png, JPEG, pdf etc) when uploading is done leadtools algorithm
-                                    is convert that file into .Tiff format and display on form. Now user can draw annotation
-                                    (ex: rectangle, eclipse, circle, table or custom annotation like start etc). on form
-                                    and save that file. When a user uploads an actual document at same time LeadTool algorithm
-                                    do OCR of that file. You can find more detail about the LeadTool SDK
-                                    <a href="https://www.leadtools.com/" target="_blank" class="link">(www.leadtools.com)</a>.
-                                </div>
-                                <div class="devtool">
-                                    Windows form application, C# 6.0, SQL Server 2014, Ajax, Windows Services, Web Api
-                                </div>
-                                <div class="teamsize"> 5</div>
-                            </div>
-                            <div class="projects">
-                                <div class="title">
-                                    PDFTextScanner
-                                </div>
-                                <div class="description">
-                                    PDFTextScanner is windows form based application. In these application we search regex into a pdf file and move file according
-                                    to its configuration. Basically these application having two files one is application
-                                    configuration file and second is rule configuration file. Application configuration file
-                                    provides configuration for the application. Application configuration file is having
-                                    detail like source folder (where to search pdf), application is running under license
-                                    mode or trial mode. Second rule file having detail like regex, where to move folder path.
-
-
-                                </div>
-                                <div class="devtool">
-                                    Winform, C#, jQuery, Windows Setup, ItextSharp
-                                </div>
-                                <div class="teamsize"> 2</div>
-                            </div>
-                            <div class="projects">
-                                <div class="title">
-                                    KajiMe
-                                </div>
-                                <div class="description">
-                                    KajiMe is actually tour management mobile app. In which admin can add/update/delete tour, tour's activity,tour's events.
-                                    Admin and user can upload image of that place and also thay can give ratting to tour.User
-                                    can buy ticket of particular tour from there.I have worked on backend related stuff.Front
-                                    end related stuff had maintain by other developer from thailand.
-
-                                </div>
-                                <div class="devtool">
-                                    Web Api, C# 6.0, SQL Server 2016, Web Api, Entity Framework, Azure, Azure Blob Storage
-
-                                </div>
-                                <div class="teamsize"> 3</div>
-                            </div>
-                            <div class="projects">
-                                <div class="title">
-                                    Medical Digital Assistant
-                                </div>
-                                <div class="description">
-                                    Medical digital assistant is a web solution for managing person’s medical report history.These applicaion contain cardiology
-                                    and sugar category. Cardilogy is saved systolic blood pressure, diastolic blood pressure
-                                    and pulse rate through out the day with timestamp of patient. sugar category is saved
-                                    random boold sugar level, fasting bood sugar level,postprandial bood sugar level information.patient
-                                    is able to generate its sugar and cardiology reports in excel or pdf files.
-
-
-                                </div>
-                                <div class="devtool">
-                                    asp.net core, C#, Jquery, bootstrap
-                                </div>
-                                <div class="teamsize"> 3</div>
-                            </div>
-                            <div class="projects">
-                                <div class="title">
-                                    Quick Box Social
-                                </div>
-                                <div class="description">
-                                    QBS system provides facility to manage campaigns for reseller and their clients. This system will be used by admin to manage
-                                    reseller and their clients. Admin will add resellers and reseller add users to work with
-                                    clients and their campaigns. System manages the user role wise authority and access.
-
-
-                                </div>
-                                <div class="devtool">
-                                    ASP.NET MVC, C#, Jquery, Bootstrap, Sql Server, Quartz
-                                </div>
-                                <div class="teamsize"> 3</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+                    </section>
+                </main>
             </div>
         </div>
     </div>
+
+    <script src="js/main.js"></script>
 </body>
 
 </html>
